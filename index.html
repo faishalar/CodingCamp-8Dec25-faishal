@@ -5,9 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/style.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    <header></header>
+    <header><h1 class="text-2xl">Aplikasi To do List</h1></header>
+    <main>
+        <section>
+            <form>
+                <input class="border rounded p-2" type="text" id="todo-input" placeholder="Masukkan todo baru">
+                <input class="border rounded p-2" type="date" id="todo-date" placeholder="Masukkan tanggal">
+                <button class="border rounded p-2 bg-green-500 text-white" type="button" onclick="tambahAktivitas();">Tambah Todo</button>
+            </form>
+        </section>
+        <section class="flex pt-2 justify-between">
+            <button class="border rounded p-2 bg-red-500 text-white" onclick="resetAktivitas();">Hapus Semua Todo</button>
+               <button class="border rounded p-2 bg-yellow-500 text-white" onclick="filterAktivitas()">Filter Todo</button>
+        </section>
+        <section class="pt-2">
+            <header class="text-2xl font-semibold">Daftar Todo</header>
+            <ul class="pt-2" id="todo-list">
+                <li>Tidak ada todo tersedia</li>
+            </ul>
+        </section>
+    </main>
+    <footer class="pt-2"></p>&copy;2025 Todo List App. All rights reserved.</p></footer>
     <script src="js/script.js"></script>
 </body>
 </html>
