@@ -33,16 +33,6 @@ function tampilkanAktivitas() {
     }); 
 }
 function filterAktivitas() {
-    var sorted = true;
-    
-    if (sorted) {
-        sorted = false;
-        aktivitas.sort((a, b) => a.tanggal.localeCompare(b.tanggal));
-        
-    } else { 
-        sorted = true;
-        console.log("masuk");
-        aktivitas.sort((a, b) => b.tanggal.localeCompare(a.tanggal));
-   }
+    aktivitas.sort((a, b) => a.tanggal.localeCompare(b.tanggal));
     tampilkanAktivitas();
 }
